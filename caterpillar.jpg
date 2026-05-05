@@ -1,0 +1,287 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    background: #1f1a17;
+    color: #f2e9df;
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    padding-top: 80px; 
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    background: #3a2a20;
+    padding: 14px 28px;
+    gap: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.4);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: top 0.3s ease;
+    backdrop-filter: blur(6px);
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+}
+
+.logo-title img {
+    height: 48px;
+    width: 48px;
+    object-fit: cover;
+    margin-right: 12px;
+    border-radius: 50%;
+    border: 2px solid #8b6b4f;
+}
+
+.logo-title h1 {
+    margin: 0;
+    font-size: 26px;
+    color: #f2e9df;
+}
+
+.navbar a,
+.dropbtn {
+    color: #f2e9df;
+    background: transparent;
+    padding: 10px 14px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 20px;
+}
+
+.navbar a:hover,
+.dropbtn:hover {
+    background: #5b3f2f;
+}
+
+.navbar input[type=text] {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 20px;
+    font-size: 15px;
+    outline: none;
+    background: #2b211b;
+    color: #f2e9df;
+}
+
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: #2b211b;
+    min-width: 190px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.5);
+}
+
+.dropdown-content a {
+    color: #f2e9df;
+    padding: 12px 16px;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background: #4a3427;
+}
+
+.show {
+    display: block;
+}
+
+
+.page-title {
+    text-align: center;
+    margin: 38px 0 14px;
+    font-size: 32px;
+    color: #e6d3bd;
+}
+
+.section-title {
+    margin: 36px 45px 10px;
+    font-size: 24px;
+    color: #d6bfa6;
+    border-left: 6px solid #8b6b4f;
+    padding-left: 14px;
+}
+
+
+.ajax-box {
+    text-align: center;
+    margin: 25px auto;
+    background: #2b211b;
+    padding: 20px;
+    width: fit-content;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.5);
+}
+
+.ajax-box select {
+    padding: 12px;
+    margin: 8px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #8b6b4f;
+    min-width: 210px;
+    background: #1f1a17;
+    color: #f2e9df;
+}
+
+
+.book-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 25px 45px;
+    justify-content: center;
+}
+
+.book-card {
+    width: 215px;
+    background: #2b211b;
+    color: #f2e9df;
+    border-radius: 18px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid #4a3427;
+}
+
+.book-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+}
+
+.book-card img {
+    width: 145px;
+    height: 215px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.6);
+}
+
+.book-card h3 {
+    font-size: 17px;
+    min-height: 45px;
+}
+
+.book-card p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #c58a5c;
+}
+
+.book-card button,
+.register-box button {
+    width: 100%;
+    padding: 11px;
+    background: #6f4a33;
+    color: #f2e9df;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.book-card button:hover,
+.register-box button:hover {
+    background: #8b5e3c;
+}
+
+/* FORMS */
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.register-box {
+    width: 380px;
+    padding: 34px;
+    background: #2b211b;
+    color: #f2e9df;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+    border: 1px solid #4a3427;
+}
+
+.register-box input,
+.register-box select {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border-radius: 10px;
+    border: 1px solid #8b6b4f;
+    background: #1f1a17;
+    color: #f2e9df;
+}
+
+
+.admin-table {
+    width: 92%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background: #2b211b;
+    color: #f2e9df;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.admin-table th {
+    background: #3a2a20;
+}
+
+.admin-table td,
+.admin-table th {
+    border: 1px solid #4a3427;
+    padding: 12px;
+}
+
+
+.site-footer {
+    text-align: center;
+    padding: 30px;
+}
+
+.site-footer a {
+    color: #8b6b4f;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.error-text {
+    color: #ffb3a7;
+    font-size: 14px;
+    text-align: left;
+    margin: 6px 0 0;
+}
+
+.register-box button:disabled {
+    background: #5b514a;
+    cursor: not-allowed;
+}
+
+.book-card {
+    transition: all 0.2s ease;
+}
